@@ -1,0 +1,47 @@
+mas('interfaz',[
+('mini_pruebas_titulo','Recogida de pruebas'),
+('pruebas_instrucciones','Hay 8 cosas sobre las mesas del pasillo y solo 4 sirven en un juicio. Tócalas para examinarlas y mete en la carpeta las 4 útiles.'),
+('pruebas_contador','En la carpeta: {n} de {max}'),
+('btn_meter','Meter en la carpeta'),('btn_sacar','Sacar de la carpeta'),('btn_dejar','Dejar donde estaba'),('btn_presentar','Entrar en sala'),
+('pruebas_faltan','Necesitas exactamente {max} pruebas en la carpeta antes de entrar.'),
+('pruebas_pregunta','Selección de pruebas: {nombre}'),('pruebas_meter','Llevarla a juicio'),('pruebas_no_meter','No llevarla a juicio'),
+('pruebas_perfecto','Las cuatro pruebas buenas. La jueza va a disfrutar.'),('pruebas_con_fallos','Te llevabas cosas que no sirven. La profe de IPE, desde el más allá, te cambia la carpeta por la correcta.'),
+('mini_juicio_titulo','En sala'),
+('juicio_conviccion','Convicción de la jueza: {n} %'),
+('juicio_paso_prueba','1. Presenta la prueba'),('juicio_paso_alegacion','2. Formula la alegación'),
+('juicio_pregunta','{afirmacion}'),('juicio_respuesta','{prueba} + {alegacion}'),
+('juicio_nulo_titulo','Sentencia: DESPIDO NULO'),('juicio_nulo','Victoria perfecta. Ha quedado acreditado el móvil antisindical y discriminatorio: readmisión inmediata de Puri y abono de los salarios de tramitación. La empresa no puede elegir pagarle y librarse de ella.'),
+('juicio_improcedente_titulo','Sentencia: DESPIDO IMPROCEDENTE'),('juicio_improcedente','Has ganado a medias. No has convencido a la jueza del móvil antisindical, pero faltan el expediente y la causa: el despido es improcedente. Como Puri es representante, es ELLA quien elige entre readmisión e indemnización, con salarios de tramitación en ambos casos. Elige volver, sobre todo por fastidiar.'),
+])
+hoja('pruebas',['id','nombre','descripción','válida','alegación_asociada','explicación','artículo','página','archivo_imagen','x','y','nota_profesor'],[
+['pr1','Carpeta del expediente','Se titula «Expediente contradictorio de Puri». Dentro hay una araña y absolutamente nada más.','si','Se omitió el expediente contradictorio','A un representante no se le puede sancionar por falta grave o muy grave sin expediente contradictorio previo.','68.a y 55.1 ET',18,'assets/objetos/expediente.svg',50,78],
+['pr2','Grabadora','Se oye a Don Evaristo, nítido: «A Puri la echo por ser del comité. Lo de las galletas me lo acabo de inventar. ¿Esto no está grabando, verdad?».','si','Móvil antisindical y discriminatorio','Acredita que la causa real es su condición de representante. Es lo que lleva a la nulidad.','55.5 y 68.c ET',20,'assets/objetos/grabadora.svg',120,120],
+['pr3','Inventario de almacén','Auditado el mismo día del despido. No falta ni una sola de las 4.000 galletas. Sobran dos.','si','Los hechos imputados son falsos','La carga de probar los hechos de la carta de despido es de la empresa. El inventario los desmiente.','105.1 LRJS',20,'assets/objetos/inventario.svg',200,84],
+['pr4','Calendario','Puri fue proclamada miembro del comité y despedida nueve días después, a 48 horas de la votación sobre el traslado.','si','Indicio por proximidad temporal: se invierte la carga de la prueba','Aportados indicios de vulneración de derechos fundamentales, corresponde a la empresa justificar que su decisión es ajena a ella.','96.1 y 181.2 LRJS',21,'assets/objetos/calendario.svg',272,122],
+['pr5','Galleta sospechosa','Tiene cara de culpable, pero se ha acogido a su derecho a no declarar.','no','','No prueba nada sobre la causa del despido ni sobre su móvil.','105.1 LRJS',21,'assets/objetos/galleta.svg',50,142],
+['pr6','Horóscopo de la jueza','Tauro: hoy alguien le traerá una prueba absurda.','no','','Es irrelevante para el objeto del pleito.','87 LRJS',21,'assets/objetos/horoscopo.svg',126,66],
+['pr7','Oso de peluche con casco','Testigo de carácter. Puri es muy buena persona, según el oso.','no','','Que Puri sea encantadora no desvirtúa la carta de despido ni acredita el móvil.','105.1 LRJS',21,'assets/objetos/peluche.svg',196,148],
+['pr8','Carta perfumada','Una carta de amor del abogado de la empresa a su propio currículum.','no','','No guarda relación con el despido.','87 LRJS',21,'assets/objetos/carta.svg',276,64],
+])
+hoja('juicio',['id','afirmación','prueba_correcta','alegaciones','alegación_correcta','explicación','artículo','página'],[
+['j1','La trabajadora sustrajo 4.000 galletas. Cua-tro-mil. Con premeditación y con leche.','pr3','Los hechos imputados son falsos | Eran galletas de mala calidad | El hurto de galletas está amparado por el crédito horario | La trabajadora tenía hambre, que es eximente','Los hechos imputados son falsos','El inventario cuadra. La empresa tiene la carga de probar los hechos de la carta de despido y no puede.','105.1 LRJS',20],
+['j2','Se ha seguido escrupulosamente el procedimiento previsto para despedir a un miembro del comité.','pr1','Se omitió el expediente contradictorio | Faltaba la autorización del Ministro | Había que pedir permiso a la lista de Borjamari | A un representante no se le puede despedir jamás por ningún motivo','Se omitió el expediente contradictorio','La falta de expediente contradictorio es un defecto formal que, por sí solo, hace improcedente el despido.','68.a, 55.1 y 55.4 ET',18],
+['j3','Es pura casualidad. A la empresa le resulta indiferente que esta señora haya sido elegida representante.','pr4','Indicio por proximidad temporal: se invierte la carga de la prueba | Las casualidades están prohibidas por el ET | El calendario gregoriano favorece a la parte actora | La trabajadora debe probar ella sola, sin dudas, lo que pensaba el jefe','Indicio por proximidad temporal: se invierte la carga de la prueba','Con indicios serios de vulneración de derechos fundamentales, es la empresa la que debe acreditar una justificación objetiva, razonable y ajena a ella.','96.1 y 181.2 LRJS',21],
+['j4','Y, en el peor de los casos, señoría, será un despido improcedente: pagamos la indemnización y no volvemos a verla.','pr2','Móvil antisindical y discriminatorio | De acuerdo, que paguen y todos contentos | El despido es procedente pero feo | Que pague el caballo','Móvil antisindical y discriminatorio','Probado el móvil, el despido es NULO: readmisión obligatoria con salarios de tramitación. Y aunque fuera improcedente, la opción sería de Puri, no de la empresa.','55.5, 55.6 y 56.4 ET',20],
+])
+esc('c4a',4,'retos','juzgado','','','r401 | r402','','','','c4b','Han despedido a Puri a 48 horas de la votación clave. Desmonta el plan de Don Evaristo.','Página 17 del Manual: vacantes.')
+reto('r401',4,'opcion','don_evaristo','Muchacho, he echado a Puri. Era vuestro séptimo voto. Ese puesto se pierde, os quedáis seis contra seis y se acabó la mayoría.',
+ 'Maldición. Seis contra seis | Falso: la vacante se cubre automáticamente con el siguiente de la misma lista | Falso: el puesto pasa a la lista que quedó segunda | Hay que repetir las elecciones enteras',
+ 'Falso: la vacante se cubre automáticamente con el siguiente de la misma lista','La vacante en el comité, sea cual sea la causa, se cubre automáticamente por el siguiente trabajador de la lista del sustituido. La mayoría sigue siendo 7 a 6.','67.4 ET',17)
+reto('r402',4,'opcion','folipe','Entonces, si el puesto no se pierde... ¿qué pretendía echando a Puri justo ahora?',
+ 'Nada, lo hace por cardio | Retrasar la votación, asustar a la plantilla y sembrar el caos mientras se aclara el despido | Quedarse él con su puesto en el comité | Que la lista de Folipe quede anulada con efectos retroactivos',
+ 'Retrasar la votación, asustar a la plantilla y sembrar el caos mientras se aclara el despido','Despedir a un representante no elimina el puesto, pero intimida y entorpece. Por eso existen garantías específicas frente a ese despido.','67.4 y 68 ET',18)
+esc('c4b',4,'pruebas','juzgado','','','','','','','c4c','Reúne las 4 pruebas útiles antes del juicio.','Sirve lo que hable de los hechos, del procedimiento, del motivo real o de la cercanía con las elecciones.')
+esc('c4c',4,'juicio','juzgado','','','','','','','c4d','Contesta a cada afirmación con la prueba y la alegación precisas.','Hechos: inventario. Procedimiento: expediente. «Casualidad»: fechas. Motivo real: la voz de su dueño.')
+esc('c4d',4,'retos','juzgado','','','r403 | r404','','','','c5a','Antes de irte: asegúrate de que distingues nulidad e improcedencia.','Página 20 del Manual, la tabla.')
+reto('r403',4,'opcion','jueza','Letrado aficionado, una pregunta para que conste. Si el despido es NULO, ¿qué ocurre?',
+ 'La empresa elige entre readmitir o pagar 33 días por año | Readmisión inmediata y obligatoria, con abono de los salarios dejados de percibir | La trabajadora cobra 20 días por año y se va | Se repiten las elecciones',
+ 'Readmisión inmediata y obligatoria, con abono de los salarios dejados de percibir','El despido nulo no admite opción por indemnización: hay que readmitir y pagar los salarios dejados de percibir.','55.6 ET; 113 LRJS',20)
+reto('r404',4,'opcion','jueza','¿Y si hubiera sido solo IMPROCEDENTE, siendo ella miembro del comité? ¿Quién elige entre readmisión e indemnización?',
+ 'La empresa, como siempre | Ella, la representante | La jueza, a cara o cruz | El comité de empresa por mayoría',
+ 'Ella, la representante','En el despido improcedente la opción corresponde por regla general a la empresa, pero si es representante legal de los trabajadores, elige la persona despedida.','56.4 ET',20)

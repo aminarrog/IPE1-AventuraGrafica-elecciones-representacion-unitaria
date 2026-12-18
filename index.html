@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+<div id="app">
+  <div id="hud" hidden>
+    <span id="hud-cap"></span><span id="hud-tiempo"></span><span id="hud-puntos"></span><span id="hud-combo"></span>
+    <span id="hud-riesgo" hidden><b></b><i><u></u></i></span>
+    <span class="hueco"></span>
+    <button id="b-pista" data-t="btn_pista"></button>
+    <button id="b-manual" data-t="btn_manual"></button>
+    <button id="b-pausa" data-t="btn_pausa"></button>
+    <button id="b-sonido"></button>
+  </div>
+  <div id="objetivo" hidden></div>
+  <div id="centro">
+    <div id="escenario" hidden><img id="fondo" alt=""><div id="actores"></div><div id="flotante" hidden></div></div>
+    <div id="voz" hidden></div>
+    <div id="opciones" hidden></div>
+    <div id="panel" hidden></div>
+  </div>
+  <div id="barra" hidden><div id="frase"></div><div id="ayuda"></div><div id="verbos"></div><div id="inventario"></div></div>
+  <div id="capa" hidden><div id="caja"></div></div>
+  <div id="manual" hidden>
+    <div id="libro">
+      <header><b data-t="manual_titulo"></b><input id="buscador" type="search" data-ph="manual_buscar"><button id="m-cerrar" data-t="btn_cerrar"></button></header>
+      <nav id="pestanas"></nav><article id="paginas"></article>
+    </div>
+  </div>
+  <div id="girar" data-t="girar_movil"></div>
+  <div id="arranque"><p></p><label hidden><span></span><input type="file" accept=".xlsx"></label></div>
+</div>
+<script src="datos/arranque.js"></script>
+<script src="js/vendor/xlsx.full.min.js"></script>
+<script src="js/motor.js"></script>
+<script src="js/ranking.js"></script>
+<script src="js/escenas.js"></script>
+<script src="js/minijuegos.js"></script>
+</body>
+</html>
